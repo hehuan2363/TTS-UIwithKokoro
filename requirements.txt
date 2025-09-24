@@ -1,0 +1,7 @@
+# Core UI runtime
+streamlit>=1.32
+numpy>=1.24
+# Pick the PyTorch build that matches your platform; this is a safe CPU default.
+torch>=2.1
+# Install the Kokoro runtime from Hexgrad (see model card for the preferred wheel name).
+kokoro-tts>=0.1.0
